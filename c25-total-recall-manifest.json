@@ -1,0 +1,22 @@
+{
+  "repo": "FacePrintPay/golf-course-project-mcp-server",
+  "stack": [
+    ".html(5)",
+    ".cs(5)",
+    ".json(4)",
+    ".yml(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "Golf Course Project MCP Server",
+  "file_count": 26,
+  "vercel_url": "https://golf-course-project-mcp-server.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/golf-course-project-mcp-server/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/golf-course-project-mcp-server/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/golf-course-project-mcp-server/README.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/github_all_repos/golf-course-project-mcp-server/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/golf-course-project-mcp-server/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/golf-course-project-mcp-server/README.md"
+  ],
+  "synced_at": "2026-12-21T21:05:35.793282"
+}
